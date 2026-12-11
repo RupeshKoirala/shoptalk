@@ -1,0 +1,11 @@
+
+/* ---------- Single-page preview only: the page runs inside a host frame ---------- */
+#themeBtn,#notesPrint{display:none}
+.top{top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+html{scroll-padding-top:calc(var(--top-h) + 16px + env(safe-area-inset-top,0px))}
+.top-in,.shell,.foot-in{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+@media (max-width:980px){
+  .top-in,.shell,body.home .shell,.foot-in{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .rail,body.home .rail{top:calc(var(--top-h) + env(safe-area-inset-top,0px));padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+}
