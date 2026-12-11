@@ -100,6 +100,7 @@ HF.play['drive'] = function (root) { ... build DOM inside root ... };
 The build fails if a day names a playground that is not registered with exactly that spelling.
 
 - `00-lib.js` has the helpers: `HF.h`, `HF.slider`, `HF.select`, `HF.number`, `HF.check`, `HF.btn`, `HF.stats`, `HF.verdict` (kinds `good`, `warn`, `bad`), `HF.bars`, `HF.rng`, `HF.clock`. The engine came from Home Field, so the global is still `HF`.
+- Playgrounds that make sound (`20-scale.js`, `21-chords.js`, `24-string.js`) use the Web Audio API behind a button and fail silently if it is unavailable.
 - `03-bench.js` has `HF.bench(root, spec)`: sliders, menus and tick boxes in, and stats, bars, a verdict and an optional SVG drawing out, from one `calc` function. Every playground so far uses it.
 - Drawings use the `sv-*` classes in `shoptalk.css` so they work in light and dark.
 - Use the existing classes (`pg-inputs`, `pg-out`, `pg-actions`, `board`, `pg-log`, `stats`, `verdict`, `bars`, `seg-btns`, `lu-info`). Colors come from the tokens in `course.css` and `shoptalk.css`, so light and dark both work.
@@ -123,13 +124,15 @@ One commit per batch of days, plus separate commits for changes to the generator
 
 ## Progress
 
-Published: days 1 to 10, stage 1, film and television (11 December 2026). Next: stage 2, music and audio (days 11 to 16), then streaming and the business (17 to 21). The full plan is in `src/syllabus.js`.
+Published: days 1 to 16, stage 1, film and television, and stage 2, music and audio (11 December 2026). Next: stage 3, screens, streaming and the business (days 17 to 21), then clothes and textiles (22 to 29). The full plan is in `src/syllabus.js`.
 
 ## Facts that will date
 
 - **Days 3, 4, 7, 8, 9 and 10.** The March 2026 Oscar winners in production design, cinematography, costume, makeup, sound, score, editing, visual effects and animated feature. Update after the March 2027 ceremony.
 - **Days 1 and 6.** The IATSE Basic Agreement (2024 to 2027): 7% first-year raise, triple time past 15 hours. It expires in summer 2027. California's expanded tax credit (2025).
 - **Day 10.** The state of AI in visual effects, from Stephen Follows's review of July 2026. Recheck every six months.
+- **Days 12 to 14.** The February 2026 Grammy winners (song, songwriter, producer, engineered and immersive albums). Update after the February 2027 ceremony. Spotify's -14 LUFS target (day 14).
+- **Day 16.** The 2026 mechanical rate (13.1 cents) and the Phonorecords V proceeding for 2028 to 2032, Spotify's 1,000-stream rule (April 2024), the 2025 Loud & Clear figures (redo each March), and per-stream estimates. Rates in `25-streams.js` are made-up round numbers.
 - **Playgrounds.** Rates in `10-budget.js`, `12-setbuild.js`, `15-schedule.js` and `19-vfx.js` are made-up round numbers and say so.
 
 ## Overlap with other courses

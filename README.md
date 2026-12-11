@@ -16,7 +16,7 @@ Each day is about an hour:
 
 ## Status (11 December 2026)
 
-Published: days 1 to 10, stage 1, film and television. About 16,000 words, 10 playgrounds, 50 quiz questions, 20 scenario decisions, 40 field-work prompts and 172 glossary terms. The full 60-day plan is in `src/syllabus.js`.
+Published: days 1 to 16, film and television, and music and audio. About 25,500 words, 16 playgrounds, 80 quiz questions, 32 scenario decisions, 64 field-work prompts and 280 glossary terms. The full 60-day plan is in `src/syllabus.js`.
 
 ## Build
 
