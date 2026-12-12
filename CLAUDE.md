@@ -124,7 +124,7 @@ One commit per batch of days, plus separate commits for changes to the generator
 
 ## Progress
 
-Published: days 1 to 16, stage 1, film and television, and stage 2, music and audio (11 December 2026). Next: stage 3, screens, streaming and the business (days 17 to 21), then clothes and textiles (22 to 29). The full plan is in `src/syllabus.js`.
+Published: days 1 to 21, part one, the screen and the sound (12 December 2026). Next: stage 4, clothes and textiles (days 22 to 29), then materials (30 to 37). The full plan is in `src/syllabus.js`.
 
 ## Facts that will date
 
@@ -133,6 +133,7 @@ Published: days 1 to 16, stage 1, film and television, and stage 2, music and au
 - **Day 10.** The state of AI in visual effects, from Stephen Follows's review of July 2026. Recheck every six months.
 - **Days 12 to 14.** The February 2026 Grammy winners (song, songwriter, producer, engineered and immersive albums). Update after the February 2027 ceremony. Spotify's -14 LUFS target (day 14).
 - **Day 16.** The 2026 mechanical rate (13.1 cents) and the Phonorecords V proceeding for 2028 to 2032, Spotify's 1,000-stream rule (April 2024), the 2025 Loud & Clear figures (redo each March), and per-stream estimates. Rates in `25-streams.js` are made-up round numbers.
+- **Days 17 to 21.** Netflix's AV1 share (December 2025, day 17). Omdia's TV shipment and mini-LED figures (3Q26, day 18). The 2026 box office, the Universal and Skydance window promises (day 19). Nielsen's Gauge for August 2026 and the Skydance merger (day 20). The Live Nation verdict and its remedies phase, and Pollstar's ticket price figure (day 21). Rates in `26-abr.js` to `30-tour.js` are made-up round numbers.
 - **Playgrounds.** Rates in `10-budget.js`, `12-setbuild.js`, `15-schedule.js` and `19-vfx.js` are made-up round numbers and say so.
 
 ## Overlap with other courses

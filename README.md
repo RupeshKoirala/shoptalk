@@ -14,9 +14,9 @@ Each day is about an hour:
 - a five-question quiz,
 - thirty minutes of field work away from the screen.
 
-## Status (11 December 2026)
+## Status (12 December 2026)
 
-Published: days 1 to 16, film and television, and music and audio. About 25,500 words, 16 playgrounds, 80 quiz questions, 32 scenario decisions, 64 field-work prompts and 280 glossary terms. The full 60-day plan is in `src/syllabus.js`.
+Published: days 1 to 21, part one, the screen and the sound. About 33,000 words, 21 playgrounds, 105 quiz questions, 42 scenario decisions, 84 field-work prompts and 367 glossary terms. The full 60-day plan is in `src/syllabus.js`.
 
 ## Build
 
