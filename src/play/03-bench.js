@@ -14,7 +14,7 @@
       s[i.k] = i.opts ? String(i.v) : i.v;
       if (i.opts) { c = HF.select(i.label, i.opts, String(i.v), on); c.set = function (v) { c.input.value = String(v); }; fields.push(c); }
       else if (i.check) { c = HF.check(i.label, i.v, on); c.set = function (v) { c.querySelector('input').checked = !!v; }; ticks.push(c); }
-      else { c = HF.slider(i.label, i.min, i.max, i.step, i.v, i.fmt, on); fields.push(c); }
+      else { c = HF.slider(i.label, i.min, i.max, i.step, i.v, i.fmt || function (v) { return String(v); }, on); fields.push(c); }
       ctl[i.k] = c;
     });
     root.appendChild(h('div', { cls: 'pg-inputs' }, fields));
