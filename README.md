@@ -16,7 +16,7 @@ Each day is about an hour:
 
 ## Status (12 December 2026)
 
-Published: days 1 to 21, part one, the screen and the sound. About 33,000 words, 21 playgrounds, 105 quiz questions, 42 scenario decisions, 84 field-work prompts and 367 glossary terms. The full 60-day plan is in `src/syllabus.js`.
+Published: all 60 days in eight stages. About 93,000 words, 60 playgrounds, 300 quiz questions, 120 scenario decisions, 240 field-work prompts and about 1,000 glossary terms. The full 60-day plan is in `src/syllabus.js`.
 
 ## Build
 
